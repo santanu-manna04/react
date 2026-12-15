@@ -1,0 +1,17 @@
+{
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "tailwindCSS.experimental.configFile": {
+    "bgchanger/src/index.css": "bgchanger/src/**",
+    "passwordgenerator/src/index.css": "passwordgenerator/src/**",
+    "talwindproject/src/index.css": [
+      "talwindproject/src/**",
+      "talwindproject/components/**"
+    ]
+  }
+}
